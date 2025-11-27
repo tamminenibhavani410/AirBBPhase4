@@ -1,0 +1,502 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\areas\\admin\\controllers\\managecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:areas\\admin\\controllers\\managecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\areas\\admin\\views\\manage\\residence.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:areas\\admin\\views\\manage\\residence.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\models\\datalayer\\configuration\\configureclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:models\\datalayer\\configuration\\configureclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\models\\datalayer\\residencecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:models\\datalayer\\residencecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\areas\\admin\\views\\manage\\user.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:areas\\admin\\views\\manage\\user.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\models\\datalayer\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:models\\datalayer\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\models\\datalayer\\queryoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:models\\datalayer\\queryoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\controllers\\residencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:controllers\\residencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\models\\datalayer\\configuration\\configurereservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:models\\datalayer\\configuration\\configurereservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\models\\datalayer\\configuration\\configureresidence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:models\\datalayer\\configuration\\configureresidence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\models\\datalayer\\configuration\\configurelocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:models\\datalayer\\configuration\\configurelocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\models\\domainmodels\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:models\\domainmodels\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\controllers\\experiencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:controllers\\experiencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\models\\datalayer\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:models\\datalayer\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\models\\datalayer\\queryextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:models\\datalayer\\queryextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\models\\domainmodels\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:models\\domainmodels\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\views\\shared\\_mainlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:views\\shared\\_mainlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\areas\\admin\\views\\manage\\locations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:areas\\admin\\views\\manage\\locations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\views\\reservations\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:views\\reservations\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\models\\domainmodels\\residence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:models\\domainmodels\\residence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\models\\viewmodels\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:models\\viewmodels\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\models\\validations\\contactrequiredattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:models\\validations\\contactrequiredattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|c:\\users\\yache\\onedrive\\attachments\\desktop\\juo_j\\fall_2025\\bhavaniharsha\\airbb-main\\airbb-main\\models\\extensionmethods\\airbbcookies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA1A875-F19D-B094-5C31-3DCCDE1106D2}|AirBB.csproj|solutionrelative:models\\extensionmethods\\airbbcookies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T00:19:20.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Residence.cshtml",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Areas\\Admin\\Views\\Manage\\Residence.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Manage\\Residence.cshtml",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Areas\\Admin\\Views\\Manage\\Residence.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Manage\\Residence.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T16:31:30.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ManageController.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Areas\\Admin\\Controllers\\ManageController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\ManageController.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Areas\\Admin\\Controllers\\ManageController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\ManageController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T05:07:14.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReservationsController.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Controllers\\ReservationsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReservationsController.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Controllers\\ReservationsController.cs",
+              "RelativeToolTip": "Controllers\\ReservationsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAApwBEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T02:48:19.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ResidenceController.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Controllers\\ResidenceController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ResidenceController.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Controllers\\ResidenceController.cs",
+              "RelativeToolTip": "Controllers\\ResidenceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T04:07:04.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "QueryOptions.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\QueryOptions.cs",
+              "RelativeDocumentMoniker": "Models\\DataLayer\\QueryOptions.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\QueryOptions.cs",
+              "RelativeToolTip": "Models\\DataLayer\\QueryOptions.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:46:58.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "Models\\DataLayer\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\Repositories\\Repository.cs",
+              "RelativeToolTip": "Models\\DataLayer\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAD4vxQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:46:06.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T16:02:23.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ConfigureLocation.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\Configuration\\ConfigureLocation.cs",
+              "RelativeDocumentMoniker": "Models\\DataLayer\\Configuration\\ConfigureLocation.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\Configuration\\ConfigureLocation.cs",
+              "RelativeToolTip": "Models\\DataLayer\\Configuration\\ConfigureLocation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T02:56:43.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ResidenceContext.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\ResidenceContext.cs",
+              "RelativeDocumentMoniker": "Models\\DataLayer\\ResidenceContext.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\ResidenceContext.cs",
+              "RelativeToolTip": "Models\\DataLayer\\ResidenceContext.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowFQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T02:40:51.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConfigureClient.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\Configuration\\ConfigureClient.cs",
+              "RelativeDocumentMoniker": "Models\\DataLayer\\Configuration\\ConfigureClient.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\Configuration\\ConfigureClient.cs",
+              "RelativeToolTip": "Models\\DataLayer\\Configuration\\ConfigureClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:01:03.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ConfigureReservation.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\Configuration\\ConfigureReservation.cs",
+              "RelativeDocumentMoniker": "Models\\DataLayer\\Configuration\\ConfigureReservation.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\Configuration\\ConfigureReservation.cs",
+              "RelativeToolTip": "Models\\DataLayer\\Configuration\\ConfigureReservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:02:49.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cshtml",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Areas\\Admin\\Views\\Manage\\User.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Manage\\User.cshtml",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Areas\\Admin\\Views\\Manage\\User.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Manage\\User.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T16:22:30.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T16:02:15.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DomainModels\\Client.cs",
+              "RelativeDocumentMoniker": "Models\\DomainModels\\Client.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DomainModels\\Client.cs",
+              "RelativeToolTip": "Models\\DomainModels\\Client.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAwwDIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T02:44:32.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ExperienceController.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Controllers\\ExperienceController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ExperienceController.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Controllers\\ExperienceController.cs",
+              "RelativeToolTip": "Controllers\\ExperienceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T04:06:55.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T02:48:09.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ConfigureResidence.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\Configuration\\ConfigureResidence.cs",
+              "RelativeDocumentMoniker": "Models\\DataLayer\\Configuration\\ConfigureResidence.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\Configuration\\ConfigureResidence.cs",
+              "RelativeToolTip": "Models\\DataLayer\\Configuration\\ConfigureResidence.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:01:56.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "Models\\DataLayer\\Repositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "Models\\DataLayer\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:45:56.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "QueryExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\QueryExtensions.cs",
+              "RelativeDocumentMoniker": "Models\\DataLayer\\QueryExtensions.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DataLayer\\QueryExtensions.cs",
+              "RelativeToolTip": "Models\\DataLayer\\QueryExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:46:49.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_MainLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Views\\Shared\\_MainLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_MainLayout.cshtml",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Views\\Shared\\_MainLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_MainLayout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T02:48:36.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T02:45:06.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T02:45:30.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Views\\Reservations\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reservations\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Views\\Reservations\\Index.cshtml",
+              "RelativeToolTip": "Views\\Reservations\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T02:47:03.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Locations.cshtml",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Areas\\Admin\\Views\\Manage\\Locations.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Manage\\Locations.cshtml",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Areas\\Admin\\Views\\Manage\\Locations.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Manage\\Locations.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAGAAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T02:47:31.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Location.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DomainModels\\Location.cs",
+              "RelativeDocumentMoniker": "Models\\DomainModels\\Location.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DomainModels\\Location.cs",
+              "RelativeToolTip": "Models\\DomainModels\\Location.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T02:38:25.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\ViewModels\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\ViewModels\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T02:40:36.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ContactRequiredAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\Validations\\ContactRequiredAttribute.cs",
+              "RelativeDocumentMoniker": "Models\\Validations\\ContactRequiredAttribute.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\Validations\\ContactRequiredAttribute.cs",
+              "RelativeToolTip": "Models\\Validations\\ContactRequiredAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T02:40:09.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AirBBCookies.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\ExtensionMethods\\AirBBCookies.cs",
+              "RelativeDocumentMoniker": "Models\\ExtensionMethods\\AirBBCookies.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\ExtensionMethods\\AirBBCookies.cs",
+              "RelativeToolTip": "Models\\ExtensionMethods\\AirBBCookies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T02:39:35.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Residence.cs",
+              "DocumentMoniker": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DomainModels\\Residence.cs",
+              "RelativeDocumentMoniker": "Models\\DomainModels\\Residence.cs",
+              "ToolTip": "C:\\Users\\yache\\OneDrive\\Attachments\\Desktop\\Juo_J\\FALL_2025\\BhavaniHarsha\\AirBB-main\\AirBB-main\\Models\\DomainModels\\Residence.cs",
+              "RelativeToolTip": "Models\\DomainModels\\Residence.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T02:39:10.056Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
